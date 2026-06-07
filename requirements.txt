@@ -1,0 +1,12 @@
+# Основные зависимости для работы с Excel и печатью
+pandas>=1.3.0
+openpyxl>=3.0.0
+
+# Для генерации тестовых PDF-этикеток (create_pdf.py)
+reportlab>=3.6.0
+
+# Для поворота PDF (rotate_pdf.py)
+pypdf>=3.0.0
+
+# Для получения информации о принтере через Win32 API (get_printer.py)
+pywin32>=300
